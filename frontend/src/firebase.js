@@ -5,7 +5,7 @@ import { getFirestore } from "firebase/firestore";
 
 // 🔸 Replace these with your real Firebase config values
 const firebaseConfig = {
-  apiKey: "AIzaSyArkIE-Q129kpLsu1Ll1e3uLzj23DE_rJc",
+  apiKey: "",
   authDomain: "epicast.firebaseapp.com",
   projectId: "epicast",
   storageBucket: "epicast.firebasestorage.app",
